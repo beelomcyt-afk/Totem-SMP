@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17100a" id="themeColor">
+<title>Totem SMP — Rejoins la saison 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120e09;--panel:#21170d;--panel2:#2b1d0e;--gold:#ffbd36;--orange:#f07820;--cream:#fff0c8;--muted:#bca98a;--line:#61401e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#75400f 0,transparent 42%),var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.navright{display:flex;align-items:center;gap:18px}.theme-toggle{border:1px solid var(--line);background:var(--panel);color:var(--cream);border-radius:999px;padding:9px 13px;font:700 13px "DM Sans",sans-serif;cursor:pointer;white-space:nowrap}.theme-toggle:hover{border-color:var(--gold)}.brand{font:700 20px "Space Grotesk";letter-spacing:.04em}.brand span{color:var(--gold)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--gold)}
+.hero{padding:90px 0 84px;text-align:center;position:relative}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #8e5c21;background:#2c1c0c;padding:8px 13px;border-radius:99px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.totem{font-size:76px;filter:drop-shadow(0 10px 24px #f28a2b55);margin:22px 0 4px;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}h1{font:700 clamp(46px,8vw,82px)/.98 "Space Grotesk";margin:12px 0 18px;letter-spacing:-.06em}h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.7}.actions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:14px 21px;font-weight:800;font-size:14px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(135deg,#ffd65b,#f28a24);color:#281505;box-shadow:0 8px 28px #f28a2433}.secondary{border:1px solid var(--line);background:#24180d;color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 auto 75px;max-width:720px}.stat{padding:19px;border:1px solid var(--line);background:#1b130c;border-radius:15px}.stat b{display:block;color:var(--gold);font:700 24px "Space Grotesk"}.stat span{font-size:12px;color:var(--muted)}
+section{padding:42px 0 64px}.sectionhead{text-align:center;margin-bottom:28px}.kicker{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.sectionhead h2{font:700 clamp(30px,5vw,43px) "Space Grotesk";margin:8px 0}.sectionhead p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:linear-gradient(155deg,#2c1d0f,#1a130c);border:1px solid var(--line);border-radius:17px;padding:19px}.percent{font:700 31px "Space Grotesk";color:var(--gold)}.card h3{font-size:15px;margin:9px 0}.card p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}
+.formbox{max-width:760px;margin:auto;background:linear-gradient(145deg,#2a1c0f,#1b140d);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px);box-shadow:0 24px 80px #0005}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:800;color:#f5dba8}input,select,textarea{width:100%;border:1px solid #65451f;background:#160f09;color:var(--cream);border-radius:10px;padding:13px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #ffbd3620}textarea{min-height:120px;resize:vertical}small,.hint{color:var(--muted);font-size:11px;line-height:1.5}.chance{margin:18px 0;padding:13px 15px;border:1px solid #79501d;background:#33210e;border-radius:12px;color:#ffda83;font-size:13px}.submitrow{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:18px}.submitrow .btn{min-width:190px}.message{font-size:13px;color:var(--gold)}.faq{max-width:800px;margin:auto;display:grid;gap:10px}.faq details{background:#1d150d;border:1px solid var(--line);border-radius:13px;padding:16px 18px}.faq summary{cursor:pointer;font-weight:700}.faq details p{color:var(--muted);font-size:14px;line-height:1.6;margin-bottom:0}.owners{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.owner{border:1px solid var(--line);background:#1c140c;padding:17px;border-radius:14px}.owner b{display:block}.owner span{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+footer{border-top:1px solid #3e2a16;margin-top:40px;padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* Thème clair */
+html[data-theme="light"]{color-scheme:light;--bg:#fffaf0;--panel:#fff3dc;--panel2:#ffebc5;--gold:#bd690d;--orange:#d66b19;--cream:#38220f;--muted:#806b54;--line:#e7c99e}
+html[data-theme="light"] body{background:radial-gradient(ellipse at 50% -15%,#ffe2ae 0,transparent 45%),var(--bg);color:var(--cream)}
+html[data-theme="light"] .eyebrow{border-color:#e8c48d;background:#fff0d4;color:#a95b0c}
+html[data-theme="light"] .secondary{border-color:var(--line);background:#fff0d7;color:var(--cream)}
+html[data-theme="light"] .stat{border-color:var(--line);background:#fff5e4}
+html[data-theme="light"] .card{background:linear-gradient(155deg,#fff1d8,#fffaf1);border-color:var(--line)}
+html[data-theme="light"] .formbox{background:linear-gradient(145deg,#fff1d8,#fffaf1);border-color:var(--line);box-shadow:0 24px 70px #8a57151a}
+html[data-theme="light"] label{color:#654018}
+html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{border-color:#dfbd8d;background:#fffdf8;color:#38220f}
+html[data-theme="light"] input:focus,html[data-theme="light"] select:focus,html[data-theme="light"] textarea:focus{border-color:#c77a20;box-shadow:0 0 0 3px #d98a2420}
+html[data-theme="light"] .chance{border-color:#e5c28b;background:#fff0d1;color:#80500f}
+html[data-theme="light"] .faq details{background:#fff5e5;border-color:var(--line)}
+html[data-theme="light"] .owner{background:#fff5e5;border-color:var(--line)}
+html[data-theme="light"] footer{border-color:#ead6b8}
+html[data-theme="light"] .theme-toggle{background:#fff3dc;color:#5a3514;border-color:#e7c99e}
+@media(max-width:800px){.cards{grid-template-columns:repeat(2,1fr)}.owners{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.navlinks{gap:12px;font-size:12px}.navlinks a:nth-child(2){display:none}.hero{padding:65px 0}.stats{gap:7px}.stat{padding:13px 7px}.stat b{font-size:20px}.stat span{font-size:10px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.owners{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#">✦ TOTEM <span>SMP</span></a><div class="navright"><div class="navlinks"><a href="#concept">Le concept</a><a href="#equipe">Équipe</a><a href="#faq">FAQ</a><a href="#candidature">Candidater ↗</a></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Activer le mode clair">☀️ Mode clair</button></div></nav>
+<header class="hero">
+<div class="eyebrow">✦ Saison 1 · Recrutement ouvert</div>
+<div class="totem" aria-hidden="true">🟨</div>
+<h1><em>LE TOTEM.</em></h1>
+<p>Un monde à construire, des aventures à vivre et une communauté à rejoindre. La première saison de Totem SMP n'attend plus que toi.</p>
+<div class="actions"><a class="btn primary" href="#candidature">Déposer ma candidature →</a><a class="btn secondary" href="#concept">Découvrir le SMP</a></div>
+</header>
+<div class="stats"><div class="stat"><b>JAVA</b><span>Édition du serveur</span></div><div class="stat"><b>13+</b><span>Âge minimum</span></div><div class="stat"><b>S1</b><span>Première saison</span></div></div>
+
+<section id="concept"><div class="sectionhead"><div class="kicker">Le recrutement</div><h2>Choisis ta façon de postuler</h2><p>Chaque candidature est étudiée par l'équipe. Les pourcentages sont des estimations indicatives, pas des garanties.</p></div>
+<div class="cards">
+<div class="card"><div class="percent">85%</div><h3>Vidéo spéciale Totem</h3><p>Une présentation vidéo créée spécialement pour Totem SMP. C'est le format mis en avant !</p></div>
+<div class="card"><div class="percent">60%</div><h3>Candidature écrite</h3><p>Présente-toi, raconte tes envies et explique ce que tu apporterais au serveur.</p></div>
+<div class="card"><div class="percent">20%</div><h3>Vidéo pour un autre SMP</h3><p>Acceptée uniquement si le montage et la présentation sont exceptionnellement soignés.</p></div>
+<div class="card"><div class="percent">50%</div><h3>Vidéo générale</h3><p>Une vidéo de présentation déjà réalisée, qui permet de découvrir ta personnalité.</p></div>
+</div></section>
+
+<section id="candidature"><div class="sectionhead"><div class="kicker">À toi de jouer</div><h2>Ta candidature commence ici</h2><p>Les champs marqués d'un * sont obligatoires.</p></div>
+<div class="formbox"><form id="application">
+<div class="formgrid">
+<div class="field"><label for="minecraft">Pseudo Minecraft *</label><input id="minecraft" name="minecraft" maxlength="32" required placeholder="Ton pseudo Java"></div>
+<div class="field"><label for="discord">Pseudo Discord *</label><input id="discord" name="discord" maxlength="80" required placeholder="pseudo ou @pseudo"></div>
+<div class="field"><label for="age">Âge *</label><input id="age" name="age" type="number" min="13" max="99" required placeholder="13"></div>
+<div class="field"><label for="type">Type de candidature *</label><select id="type" name="type" required><option value="">Choisir un format</option><option>Vidéo spéciale Totem</option><option>Candidature écrite</option><option>Vidéo destinée à un autre SMP</option><option>Vidéo générale</option></select></div>
+<div class="field full" id="videoField"><label for="video">Lien de ta vidéo</label><input id="video" name="video" type="url" placeholder="https://..."><small>Un lien accessible à l'équipe (YouTube, Google Drive, etc.). Obligatoire pour les candidatures vidéo.</small></div>
+<div class="field full"><label for="motivation">Présente-toi et explique ta motivation *</label><textarea id="motivation" name="motivation" maxlength="1800" required placeholder="Qui es-tu ? Depuis combien de temps joues-tu à Minecraft ? Pourquoi veux-tu rejoindre Totem SMP ?"></textarea><small>1800 caractères maximum.</small></div>
+<div class="field full"><label for="availability">Tes disponibilités (facultatif)</label><input id="availability" name="availability" maxlength="300" placeholder="Ex. : soirs de semaine et week-ends"></div>
+</div>
+<div class="chance" id="chance">✨ Sélectionne un type de candidature pour afficher son taux indicatif.</div>
+<div class="submitrow"><button class="btn primary" type="submit" id="send">Envoyer ma candidature ↗</button><span class="message" id="message" role="status" aria-live="polite"></span></div>
+<p class="hint">En envoyant ce formulaire, tu autorises l'équipe Totem SMP à consulter les informations transmises pour étudier ta candidature. N'envoie pas d'informations personnelles sensibles.</p>
+</form></div></section>
+
+<section id="equipe"><div class="sectionhead"><div class="kicker">Derrière le serveur</div><h2>L'équipe Totem SMP</h2><p>Les personnes qui font vivre le projet.</p></div><div class="owners">
+<div class="owner"><span>Owners</span><b>YoyoteMC</b></div><div class="owner"><span>Owners</span><b>Beelo</b></div>
+<div class="owner"><span>Head Admin</span><b>AzePC</b><b>Krakeur</b></div>
+<div class="owner"><span>Admin</span><b>Likosa</b><b>Creeper</b><b>Wetoxx</b></div>
+<div class="owner"><span>Developer</span><b>MRLoutres</b></div>
+</div></section>
+
+<section id="faq"><div class="sectionhead"><div class="kicker">Questions fréquentes</div><h2>FAQ</h2><p>Tout ce qu'il faut savoir avant de postuler.</p></div><div class="faq">
+<details><summary>Sur quelle édition jouons-nous ?</summary><p>Totem SMP est un serveur Minecraft Java Edition.</p></details>
+<details><summary>Quel âge faut-il avoir ?</summary><p>Le serveur est ouvert aux joueurs de 13 ans et plus.</p></details>
+<details><summary>Quelle saison est en cours ?</summary><p>Nous préparons la saison 1 de Totem SMP.</p></details>
+<details><summary>Comment envoyer une candidature ?</summary><p>Remplis le formulaire sur cette page. Ton dossier sera transmis dans le salon Discord privé de recrutement, accessible à l'équipe.</p></details>
+<details><summary>Les pourcentages garantissent-ils une acceptation ?</summary><p>Non. Ce sont des taux indicatifs associés aux formats de candidature. La décision finale appartient à l'équipe et dépend de la qualité du dossier.</p></details>
+<details><summary>Quand aurai-je une réponse ?</summary><p>L'équipe examinera les candidatures dès que possible. Vérifie tes messages Discord si l'équipe doit te recontacter.</p></details>
+<details><summary>Qui dirige Totem SMP ?</summary><p>Les owners sont YoyoteMC et Beelo. L'équipe comprend AzePC et Krakeur en Head Admin, Likosa, Creeper et Wetoxx en Admin, et MRLoutres au développement.</p></details>
+</div></section>
+<footer><span>✦ TOTEM SMP · Saison 1</span><span>Un monde. Une équipe. Une aventure.</span><span>© 2026 Totem SMP · Tous droits réservés.</span></footer>
+</div>
+<script>
+const themeToggle=document.querySelector("#themeToggle"), themeColor=document.querySelector("#themeColor");
+function setTheme(theme){document.documentElement.dataset.theme=theme;const light=theme==="light";themeToggle.textContent=light?"🌙 Mode sombre":"☀️ Mode clair";themeToggle.setAttribute("aria-label",light?"Activer le mode sombre":"Activer le mode clair");themeColor.content=light?"#fffaf0":"#17100a";try{localStorage.setItem("totem-smp-theme",theme)}catch(e){}}
+let savedTheme="dark";try{savedTheme=localStorage.getItem("totem-smp-theme")||"dark"}catch(e){}setTheme(savedTheme);
+themeToggle.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
+const typeEl=document.querySelector("#type"), chance=document.querySelector("#chance"), video=document.querySelector("#video"), videoField=document.querySelector("#videoField");
+const chances={"Vidéo spéciale Totem":"85 % — le format recommandé !","Candidature écrite":"60 % — soigne ta présentation.","Vidéo destinée à un autre SMP":"20 % — montage exceptionnel attendu.","Vidéo générale":"50 % — présente bien ta personnalité."};
+function updateType(){const t=typeEl.value;chance.textContent=t?`✨ Chance indicative : ${chances[t]}`:"✨ Sélectionne un type de candidature pour afficher son taux indicatif.";const written=t==="Candidature écrite";video.required=!!t&&!written;videoField.style.opacity=written?".55":"1";video.placeholder=written?"Facultatif pour une candidature écrite":"https://...";}
+typeEl.addEventListener("change",updateType);updateType();
+document.querySelector("#application").addEventListener("submit",async e=>{
+ e.preventDefault();const form=e.currentTarget, btn=document.querySelector("#send"), msg=document.querySelector("#message");
+ const data=Object.fromEntries(new FormData(form).entries());
+ btn.disabled=true;btn.textContent="Envoi en cours…";msg.textContent="";
+ try{const r=await fetch("/api/applications",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});const result=await r.json();if(!r.ok)throw new Error(result.error||"Erreur lors de l'envoi.");form.reset();updateType();msg.textContent="✓ Candidature envoyée ! Merci, l'équipe l'étudiera bientôt.";}
+ catch(err){msg.textContent="⚠ "+err.message;}
+ finally{btn.disabled=false;btn.textContent="Envoyer ma candidature ↗";}
+});
+</script>
+</body></html>
