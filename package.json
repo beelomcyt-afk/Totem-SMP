@@ -1,0 +1,14 @@
+{
+  "name": "totem-smp-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Totem SMP application website with private Discord submission webhook",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
